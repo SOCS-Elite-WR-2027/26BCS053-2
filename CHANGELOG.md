@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a5f43ed] - 2026-12-29 13:07:05 IST
+
+- **Progression**: `18be523` --> `308fc49` --> `a5f43ed`
+- **Old Commit Hash**: `18be523`
+- **New Commit Hash**: `a5f43ed`
+- **Timestamp (IST)**: `2026-12-29 13:07:05 IST`
+- **Commit Message**: `Team communication`
+
+### Progression Summary
+Added `TeamCommunicationScreen` with role-aware announcement publishing for coaches and message viewing for players.
+Included `NEW`/`READ` status badges, timestamps, and one-tap mark-as-read controls.
+Styled announcements using `AthleticCard`, `AthleticTextField`, and `AthleticPrimaryButton`.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [18be523] - 2026-12-29 13:02:02 IST
 
 - **Progression**: `34099cc` --> `4effd0b` --> `18be523`
