@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d5ff0c1] - 2026-12-29 13:16:52 IST
+
+- **Progression**: `11e02f6` --> `8c1d904` --> `d5ff0c1`
+- **Old Commit Hash**: `11e02f6`
+- **New Commit Hash**: `d5ff0c1`
+- **Timestamp (IST)**: `2026-12-29 13:16:52 IST`
+- **Commit Message**: `Training drill library`
+
+### Progression Summary
+Upgraded `DrillsScreen` into a searchable Training Drill Library with title and category search.
+Added favorite drill toggling with heart icon buttons alongside intensity filter chips (`All`, `Low`, `Medium`, `High`).
+Styled drill cards with `AthleticCard`, `AthleticTextField`, and intensity status `AthleticBadge` indicators.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [11e02f6] - 2026-12-29 13:16:16 IST
 
 - **Progression**: `645adb4` --> `2665500` --> `11e02f6`
