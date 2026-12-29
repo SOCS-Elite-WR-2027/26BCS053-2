@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [34099cc] - 2026-12-29 13:00:33 IST
+
+- **Progression**: `0d2679b` --> `6f34e2e` --> `34099cc`
+- **Old Commit Hash**: `0d2679b`
+- **New Commit Hash**: `34099cc`
+- **Timestamp (IST)**: `2026-12-29 13:00:33 IST`
+- **Commit Message**: `Player management`
+
+### Progression Summary
+Upgraded `RosterScreen` into a full Player Management module with live search by name or jersey number.
+Added position filter chips (`All`, `GK`, `DEF`, `MID`, `FWD`) and a fitness sorting toggle.
+Styled player rows with `AthleticCard`, `AthleticTextField`, and availability status `AthleticBadge` indicators.
+Kept one-tap availability toggling synchronized through `RosterViewModel`.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [0d2679b] - 2026-12-29 12:59:58 IST
 
 - **Progression**: `e121f74` --> `2dc674f` --> `0d2679b`
