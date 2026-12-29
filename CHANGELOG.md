@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [ebbe230] - 2026-12-29 13:20:11 IST
+
+- **Progression**: `7983742` --> `c600778` --> `ebbe230`
+- **Old Commit Hash**: `7983742`
+- **New Commit Hash**: `ebbe230`
+- **Timestamp (IST)**: `2026-12-29 13:20:11 IST`
+- **Commit Message**: `Fitness, injuries, insights, and reports`
+
+### Progression Summary
+Added `FitnessAndInjuryScreen` covering stamina, speed, strength, agility, and endurance bar charts alongside role-gated injury and recovery records.
+Added `InsightsAndReportsScreen` featuring smart training recommendations with accept/dismiss actions, PDF/CSV report export triggers, and offline sync status indicators.
+Styled all cards and status badges consistently with the athletic navy/electric green design system.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [7983742] - 2026-12-29 13:18:55 IST
 
 - **Progression**: `d5ff0c1` --> `9f0e549` --> `7983742`
