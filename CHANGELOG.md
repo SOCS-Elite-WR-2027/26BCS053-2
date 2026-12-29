@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [645adb4] - 2026-12-29 13:15:40 IST
+
+- **Progression**: `40fbdd9` --> `4bba7f5` --> `645adb4`
+- **Old Commit Hash**: `40fbdd9`
+- **New Commit Hash**: `645adb4`
+- **Timestamp (IST)**: `2026-12-29 13:15:40 IST`
+- **Commit Message**: `Attendance management`
+
+### Progression Summary
+Added `AttendanceScreen` with `AttendanceStatus` (`Present`, `Absent`, `Late`, `Excused`) chips for each player.
+Added bulk "Mark All Present" action and automatic team attendance percentage calculation with status badge.
+Styled attendance cards with the athletic design system components.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [40fbdd9] - 2026-12-29 13:14:54 IST
 
 - **Progression**: `a520fc3` --> `9312546` --> `40fbdd9`
