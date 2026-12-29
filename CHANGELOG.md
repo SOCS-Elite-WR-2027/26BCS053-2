@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [18be523] - 2026-12-29 13:02:02 IST
+
+- **Progression**: `34099cc` --> `4effd0b` --> `18be523`
+- **Old Commit Hash**: `34099cc`
+- **New Commit Hash**: `18be523`
+- **Timestamp (IST)**: `2026-12-29 13:02:02 IST`
+- **Commit Message**: `Player profiles`
+
+### Progression Summary
+Added `PlayerProfileScreen` showing player header details, position, jersey number, and availability status badge.
+Integrated `AthleticMetricBarChart` to visualize weekly fitness progress trends.
+Added role-gated private coach performance notes with editable `AthleticTextField` and save button visible only to coaches.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [34099cc] - 2026-12-29 13:00:33 IST
 
 - **Progression**: `0d2679b` --> `6f34e2e` --> `34099cc`
