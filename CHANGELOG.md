@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [8e6270c] - 2026-12-29 12:51:40 IST
+
+- **Progression**: `d07caa4` --> `8e6270c`
+- **Old Commit Hash**: `d07caa4`
+- **New Commit Hash**: `8e6270c`
+- **Timestamp (IST)**: `2026-12-29 12:51:40 IST`
+- **Commit Message**: `design system`
+
+### Progression Summary
+Added the SportsCoach Board athletic design system with dark navy backgrounds, electric green accents, crisp white typography, and subtle gradients.
+Created `DesignTokens.kt` with consistent spacing, corner radii, shapes, and Material 3 typography scales.
+Updated `Theme.kt` to support both dark and light modes with custom extended gradient and semantic colors via `CompositionLocalProvider`.
+Added `AthleticComponents.kt` with reusable cards, buttons, text fields, status badges, metric bar chart, loading states, confirm dialog, and bottom navigation bar.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [0b89f97] - 2026-12-29 12:02:55 IST
 
 - **Progression**: `0bc95d4` --> `0b89f97`
