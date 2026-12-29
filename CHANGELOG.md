@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [e121f74] - 2026-12-29 12:56:30 IST
+
+- **Progression**: `2dbefcf` --> `9058b7e` --> `e121f74`
+- **Old Commit Hash**: `2dbefcf`
+- **New Commit Hash**: `e121f74`
+- **Timestamp (IST)**: `2026-12-29 12:56:30 IST`
+- **Commit Message**: `Navigation`
+
+### Progression Summary
+Integrated `AuthScreen`, `OnboardingScreen`, and the 5-tab adaptive navigation shell (`Dashboard`, `Teams`, `Training`, `Tactics`, `Profile`) inside `SportsCoachApp.kt`.
+Switched bottom navigation on phones to the themed `AthleticBottomBar` while preserving `NavigationRail` on tablets.
+Added `ProfileScreen.kt` displaying the signed-in user's role badge, organization/team info, and Sign Out action.
+Preserved active tab state across recompositions and configuration changes using `rememberSaveable`.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [2dbefcf] - 2026-12-29 12:55:52 IST
 
 - **Progression**: `feea33a` --> `968063f` --> `2dbefcf`
