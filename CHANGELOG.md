@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [feea33a] - 2026-12-29 12:55:05 IST
+
+- **Progression**: `9d26d27` --> `b82eac7` --> `feea33a`
+- **Old Commit Hash**: `9d26d27`
+- **New Commit Hash**: `feea33a`
+- **Timestamp (IST)**: `2026-12-29 12:55:05 IST`
+- **Commit Message**: `Onboarding`
+
+### Progression Summary
+Added a multi-step onboarding flow (`OnboardingScreen` and `OnboardingViewModel`) with progress indicators, step navigation, and a skip option.
+Allowed users to choose between Coach and Player roles during onboarding.
+Enabled coaches to create an organization, pick a primary sport, and name their first team, while players can join using an invitation code.
+Styled the onboarding experience with athletic cards, badges, icons, and validated text fields.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [9d26d27] - 2026-12-29 12:54:25 IST
 
 - **Progression**: `8e6270c` --> `6d60e17` --> `9d26d27`
