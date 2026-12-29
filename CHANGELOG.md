@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a520fc3] - 2026-12-29 13:11:09 IST
+
+- **Progression**: `a5f43ed` --> `f28cf7a` --> `a520fc3`
+- **Old Commit Hash**: `a5f43ed`
+- **New Commit Hash**: `a520fc3`
+- **Timestamp (IST)**: `2026-12-29 13:11:09 IST`
+- **Commit Message**: `Team calendar`
+
+### Progression Summary
+Added `TeamCalendarScreen` with Month, Week, and Day view filter chips.
+Created `TeamCalendarEvent` and `CalendarEventType` models covering Training, Match, Tournament, and Rest Day schedules.
+Rendered events with date, time, venue, and color-coded status badges using `AthleticCard` and `AthleticBadge`.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [a5f43ed] - 2026-12-29 13:07:05 IST
 
 - **Progression**: `18be523` --> `308fc49` --> `a5f43ed`
