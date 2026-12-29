@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [7983742] - 2026-12-29 13:18:55 IST
+
+- **Progression**: `d5ff0c1` --> `9f0e549` --> `7983742`
+- **Old Commit Hash**: `d5ff0c1`
+- **New Commit Hash**: `7983742`
+- **Timestamp (IST)**: `2026-12-29 13:18:55 IST`
+- **Commit Message**: `Tactical playbook and matches`
+
+### Progression Summary
+Added `FormationLibraryScreen` covering 4-3-3, 4-4-2, 3-5-2, 4-2-3-1, and 3-4-3 presets with load-on-board actions.
+Added `TacticalPlaybookScreen` with category filters (`Attacking`, `Defending`, `Transitions`, `Set Pieces`).
+Added `MatchManagementScreen` with upcoming/completed fixture filtering and result badges.
+Added `MatchPreparationScreen` for selecting starting lineups with availability/injury status indicators.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [d5ff0c1] - 2026-12-29 13:16:52 IST
 
 - **Progression**: `11e02f6` --> `8c1d904` --> `d5ff0c1`
