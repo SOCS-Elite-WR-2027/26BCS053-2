@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0b89f97] - 2026-12-29 12:02:55 IST
+
+- **Progression**: `0bc95d4` --> `0b89f97`
+- **Old Commit Hash**: `0bc95d4`
+- **New Commit Hash**: `0b89f97`
+- **Timestamp (IST)**: `2026-12-29 12:02:55 IST`
+- **Commit Message**: `initial commit`
+
+### Progression Summary
+Moved the `.agents/skills/commit-progression-changelog-builder/` directory from `setup/.agents/` to the repository root so agent skills live at the top level.
+Updated `opencode.json` so the `skills` path points to `./.agents/skills`, registering `commit-progression-changelog-builder`.
+No application source files were modified; this change finalizes the repository's skill layout and registration.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
