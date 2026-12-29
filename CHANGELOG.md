@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [2dbefcf] - 2026-12-29 12:55:52 IST
+
+- **Progression**: `feea33a` --> `968063f` --> `2dbefcf`
+- **Old Commit Hash**: `feea33a`
+- **New Commit Hash**: `2dbefcf`
+- **Timestamp (IST)**: `2026-12-29 12:55:52 IST`
+- **Commit Message**: `Dashboard`
+
+### Progression Summary
+Upgraded `DashboardScreen` and `DashboardViewModel` to be role-aware for Coach and Player accounts.
+Added squad availability, attendance percentage, upcoming matches, average fitness readiness, and recent activity feed cards.
+Styled the dashboard with the athletic navy/electric green design system (`AthleticCard`, `AthleticBadge`, consistent spacing tokens).
+Added role-specific quick actions for managing teams, viewing tactics, and scheduling/viewing drills.
+
+### Keylogger Report
+No `.log` files were found in `setup/keylogger/Windows/logs/` at the time of this commit.
+Because no keylogger capture was available, keystroke activity could not be reconstructed or compared against the staged diff.
+To enable automated comparison on future commits, ensure the Windows keylogger is writing `.log` files into `setup/keylogger/Windows/logs/`.
+
+---
+
 ## [feea33a] - 2026-12-29 12:55:05 IST
 
 - **Progression**: `9d26d27` --> `b82eac7` --> `feea33a`
