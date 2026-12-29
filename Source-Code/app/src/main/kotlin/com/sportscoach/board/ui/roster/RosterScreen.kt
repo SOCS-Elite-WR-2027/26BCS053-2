@@ -10,17 +10,26 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.material3.Card
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.dp
 import com.sportscoach.board.domain.model.PlayerPosition
+import com.sportscoach.board.ui.components.AthleticBadge
+import com.sportscoach.board.ui.components.AthleticCard
+import com.sportscoach.board.ui.components.AthleticTextField
+import com.sportscoach.board.ui.components.BadgeTone
+import com.sportscoach.board.ui.theme.AthleticSpacing
 
 @Composable
 fun RosterScreen(
@@ -29,22 +38,43 @@ fun RosterScreen(
     onToggleAvailability: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
+    var searchQuery by remember { mutableStateOf("") }
+    var sortByFitness by remember { mutableStateOf(false) }
+
+    val visiblePlayers = uiState.players
+        .filter { player ->
+            searchQuery.isBlank() ||
+                player.name.contains(searchQuery, ignoreCase = true) ||
+                player.number.toString() == searchQuery.trim()
+        }
+        .let { list ->
+            if (sortByFitness) list.sortedByDescending { it.fitnessScore } else list.sortedBy { it.number }
+        }
+
     Column(
         modifier = modifier
             .fillMaxSize()
-            .padding(horizontal = 16.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+            .padding(horizontal = AthleticSpacing.md),
+        verticalArrangement = Arrangement.spacedBy(AthleticSpacing.sm)
     ) {
         Text(
-            text = "Team Roster",
+            text = "Player Management",
             style = MaterialTheme.typography.headlineSmall,
             fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(top = 12.dp)
+            modifier = Modifier.padding(top = AthleticSpacing.sm)
+        )
+
+        AthleticTextField(
+            value = searchQuery,
+            onValueChange = { searchQuery = it },
+            label = "Search players",
+            placeholder = "Name or jersey #",
+            leadingIcon = Icons.Default.Search
         )
 
         Row(
             modifier = Modifier.horizontalScroll(rememberScrollState()),
-            horizontalArrangement = Arrangement.spacedBy(8.dp)
+            horizontalArrangement = Arrangement.spacedBy(AthleticSpacing.xs)
         ) {
             FilterChip(
                 selected = uiState.selectedPosition == null,
@@ -58,27 +88,39 @@ fun RosterScreen(
                     label = { Text(position.name) }
                 )
             }
+            FilterChip(
+                selected = sortByFitness,
+                onClick = { sortByFitness = !sortByFitness },
+                label = { Text("Sort: Fitness") }
+            )
         }
 
-        LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            items(uiState.players, key = { it.id }) { player ->
-                Card(modifier = Modifier.fillMaxWidth()) {
+        LazyColumn(verticalArrangement = Arrangement.spacedBy(AthleticSpacing.xs)) {
+            items(visiblePlayers, key = { it.id }) { player ->
+                AthleticCard(modifier = Modifier.fillMaxWidth()) {
                     Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(16.dp),
+                        modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Column(
                             modifier = Modifier.weight(1f),
-                            verticalArrangement = Arrangement.spacedBy(2.dp)
+                            verticalArrangement = Arrangement.spacedBy(AthleticSpacing.xxs)
                         ) {
-                            Text(
-                                text = "#${player.number} ${player.name}",
-                                style = MaterialTheme.typography.titleSmall,
-                                fontWeight = FontWeight.SemiBold
-                            )
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(AthleticSpacing.xs),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                Text(
+                                    text = "#${player.number} ${player.name}",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    fontWeight = FontWeight.SemiBold
+                                )
+                                AthleticBadge(
+                                    label = player.position.name,
+                                    tone = if (player.isAvailable) BadgeTone.SUCCESS else BadgeTone.WARNING
+                                )
+                            }
                             Text(
                                 text = "${player.position.label} • Fitness ${player.fitnessScore}%",
                                 style = MaterialTheme.typography.bodySmall,
